@@ -1,5 +1,7 @@
 # GPT-2 From Scratch
 
+[![CPU](https://github.com/damnilo/GPT-2-From-Scratch-Cpp/actions/workflows/cpu.yml/badge.svg)](https://github.com/damnilo/GPT-2-From-Scratch-Cpp/actions/workflows/cpu.yml)
+
 On a Tesla T4, this from-scratch C++/CUDA GPT-2 reaches 31% of the FP32 peak with a tiled GEMM and 52% with cuBLAS. A first WMMA kernel reaches 3.3% of the FP16 tensor peak and stays off the training path.
 
 A GPT-style language model in C++, with no PyTorch or TensorFlow. The repository contains a byte-level BPE tokenizer, a row-major tensor library, the transformer, training, checkpoints, sampling, and a benchmark.
